@@ -22,6 +22,11 @@ TCP事件的入口在 `CoreThread::RecvTcpData`，每接收到一个新的 TCP �
 
 `Event` 由于需要被多个 viewer 接收，所以他应该是可以被 `clone` 的，现在的设计有一点小问题，包含了 `PalInfo*`, 这个会尽快改掉，改为只包含 `PalInfoKey` (即 IP+Port)
 
+## 发送消息
 
+_这部分还在重构中，部分代码的行为跟描述不符_
 
+发送消息主要通过 `Command` 类来实现，大部分控制消息是同步发送的，只有 `Command::SendMessage` 是异步发送(通过外部起一个新的发送线程来实现)。
+
+大部分消息是通过 UDP 来发送，只有图片(通过 `Command::SendSublayer`), 文件和目录通过 TCP 来发送。
 
