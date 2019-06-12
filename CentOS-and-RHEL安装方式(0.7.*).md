@@ -5,6 +5,7 @@ sudo ln -s /usr/bin/cmake3 /usr/bin/cmake
 
 git clone git://github.com/iptux-src/iptux.git
 cd iptux
+git checkout iptux-0-7
 mkdir build && cd build && cmake .. && make
 sudo make install
 
