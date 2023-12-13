@@ -6,3 +6,6 @@
 | Debian jessie | 0.21 | 3.14 |
 | Debian stretch | 0.37/0.49 | 3.22 |
 | Debian buster | 0.49 | 3.24 |
+
+* meson compile: >= 0.54 https://mesonbuild.com/Commands.html#compile
+* meson install: >= 0.47 https://mesonbuild.com/Commands.html#install
