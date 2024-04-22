@@ -19,5 +19,6 @@
 sudo snap install --classic snapcraft
 cd /path/to/iptux
 /snap/bin/snapcraft
-
+sudo snap install ./iptux_*.snap --dangerous
+/snap/bin/iptux
 ```
