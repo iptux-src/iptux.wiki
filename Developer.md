@@ -17,5 +17,7 @@
 
 ```sh
 sudo snap install --classic snapcraft
+cd /path/to/iptux
+/snap/bin/snapcraft
 
 ```
