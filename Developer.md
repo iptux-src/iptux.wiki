@@ -7,11 +7,11 @@
 5. create a release from https://github.com/iptux-src/iptux/tags
 6. update https://github.com/iptux-src/homebrew-iptux
 7. publish snap
-  - visit https://snapcraft.io/iptux/builds and check whether the builds are finished. 
-  - visit https://snapcraft.io/iptux/releases, check whether the version is the new one. If not, trigger re-build in https://snapcraft.io/iptux/builds. Waiting for the builds to be finished.
-  - confirm arm64 & amd64 are built successfully. If not, fix the bug.
-  - run `snap switch --channel edge iptux && snap refresh` to install the newest edge version. do some basic checks.
-  - release the new version on snap
+   - visit https://snapcraft.io/iptux/builds and check whether the builds are finished. 
+   - visit https://snapcraft.io/iptux/releases, check whether the version is the new one. If not, trigger re-build in https://snapcraft.io/iptux/builds. Waiting for the builds to be finished.
+   - confirm arm64 & amd64 are built successfully. If not, fix the bug.
+   - run `snap switch --channel edge iptux && snap refresh` to install the newest edge version. do some basic checks.
+   - release the new version on snap
 
 # How to test snap build locally
 
