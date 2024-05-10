@@ -3,6 +3,7 @@
 1. update `NEWS`.
 2. bump version in `meson.build`.
 3. update po (guide in `README.md`).
+4. build & check `share/metainfo/io.github.iptux_src.iptux.metainfo.xml` is correct, especially for releases part.
 4. commit & push.
 4. `git tag -a "v0.X.Y"; git push --tags`
 5. create a release from https://github.com/iptux-src/iptux/tags
