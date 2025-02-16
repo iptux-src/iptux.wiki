@@ -21,6 +21,7 @@
 sudo snap install --classic snapcraft
 cd /path/to/iptux
 /snap/bin/snapcraft
+# /snap/bin/snapcraft --use-lxd # if KVM is not supported
 sudo snap install ./iptux_*.snap --dangerous
 /snap/bin/iptux
 ```
