@@ -16,7 +16,7 @@
 </tr>
 <tr>
 <td>Ubuntu 24.04 (nobel)</td>
-<td>meson 1.3.2, glib2.0: 2.72</td>
+<td>meson 1.3.2, glib2.0: 2.80</td>
 <td></td>
 </tr>
 </table>
